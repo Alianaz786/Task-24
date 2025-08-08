@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>What Our Interns Say</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header class="header">
+    <h1>What Our Interns Say</h1>
+    <p class="subtitle">Hear from those who’ve experienced our programs</p>
+  </header>
+
+  <!-- Testimonial Slider Section -->
+  <section class="testimonial-section">
+    <div class="slider-container">
+      <button class="prev" onclick="prevSlide()">&#10094;</button>
+      <div class="slider" id="slider">
+        
+        <!-- Slide 1 -->
+        <div class="card">
+          <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Ayesha Khan">
+          <h3>Ayesha Khan</h3>
+          <p class="role">Web Developer Intern</p>
+          <p class="review">This internship gave me real-world experience and boosted my confidence.</p>
+          <div class="stars">★★★★★</div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="card">
+          <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Ali Raza">
+          <h3>Ali Raza</h3>
+          <p class="role">Data Analyst Intern</p>
+          <p class="review">I loved the mentorship and the project-based learning approach.</p>
+          <div class="stars">★★★★☆</div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="card">
+          <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Sana Malik">
+          <h3>Sana Malik</h3>
+          <p class="role">UI/UX Designer Intern</p>
+          <p class="review">A fantastic learning platform with supportive trainers.</p>
+          <div class="stars">★★★★★</div>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="card">
+          <img src="https://randomuser.me/api/portraits/men/76.jpg" alt="Ahmed Noor">
+          <h3>Ahmed Noor</h3>
+          <p class="role">Cybersecurity Intern</p>
+          <p class="review">Amazing exposure to real-time projects and security tools!</p>
+          <div class="stars">★★★★☆</div>
+        </div>
+
+      </div>
+      <button class="next" onclick="nextSlide()">&#10095;</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

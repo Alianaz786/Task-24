@@ -1,0 +1,118 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: #f4f7fa;
+  color: #333;
+}
+
+.header {
+  text-align: center;
+  padding: 40px 20px 20px;
+  background: linear-gradient(to right, #1e90ff, #00bfff);
+  color: white;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: #e0f0ff;
+}
+
+/* Slider Section */
+.testimonial-section {
+  padding: 50px 20px;
+  max-width: 1200px;
+  margin: auto;
+  overflow: hidden;
+}
+
+.slider-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.slider {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+  gap: 20px;
+  overflow: hidden;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  min-width: 300px;
+  max-width: 350px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+  text-align: center;
+  transition: transform 0.3s ease;
+  flex-shrink: 0;
+}
+
+.card img {
+  border-radius: 50%;
+  width: 80px;
+  height: 80px;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  margin: 10px 0 5px;
+  font-size: 1.2rem;
+}
+
+.card .role {
+  font-size: 0.9rem;
+  color: #777;
+}
+
+.card .review {
+  font-size: 0.95rem;
+  margin: 15px 0;
+  color: #555;
+}
+
+.card .stars {
+  color: #f9a825;
+  font-size: 1.2rem;
+}
+
+/* Slider Buttons */
+.prev, .next {
+  background-color: #1e90ff;
+  color: white;
+  border: none;
+  font-size: 2rem;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 50%;
+  position: absolute;
+  z-index: 2;
+}
+
+.prev:hover, .next:hover {
+  background-color: #187bcd;
+}
+
+.prev {
+  left: -30px;
+}
+
+.next {
+  right: -30px;
+}
+
+@media (max-width: 768px) {
+  .card {
+    min-width: 100%;
+  }
+
+  .prev, .next {
+    display: none;
+  }
+
+  .slider {
+    gap: 0;
+  }
+}
